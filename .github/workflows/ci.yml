@@ -23,7 +23,7 @@ jobs:
           python-version: "3.11"
 
       - name: Install ruff
-        run: pip install "ruff>=0.4.0"
+        run: pip install "ruff>=0.17.7"
 
       - name: Run ruff
         run: ruff check .
