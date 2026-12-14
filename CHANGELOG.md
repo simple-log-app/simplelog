@@ -4,6 +4,16 @@ All notable changes to SimpleLog are documented in this file.
 
 ## [Unreleased]
 
+## [2.3.1] - 2026-12-14
+
+### Changed
+
+- Updated the libraries the application is built with.
+
+### Fixed
+
+- The Linux installer now installs the dependencies of the .deb package.
+
 ## [2.3.0] - 2026-10-24
 
 ### Changed
