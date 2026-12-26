@@ -30,7 +30,8 @@ DMG_NAME="dist/SimpleLog-macOS-arm64.dmg"
 
 rm -rf "$DMG_STAGING"
 mkdir -p "$DMG_STAGING"
-cp -r "dist/SimpleLog.app" "$DMG_STAGING/"
+cp -R "dist/SimpleLog.app" "$DMG_STAGING/"   # -R keeps the symlinks the signature needs
+codesign --verify --deep --strict "$DMG_STAGING/SimpleLog.app"
 
 # Applications symlink so user can drag-and-drop
 ln -sf /Applications "$DMG_STAGING/Applications"

@@ -4,6 +4,10 @@ Alle nennenswerten Änderungen an SimpleLog werden in dieser Datei dokumentiert.
 
 ## [Unveröffentlicht]
 
+### Behoben
+
+- Die macOS-App hat jetzt eine gültige Signatur, sodass macOS sie seltener blockiert.
+
 ## [2.3.1] - 2026-12-14
 
 ### Geändert
