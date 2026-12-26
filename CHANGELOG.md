@@ -4,6 +4,8 @@ All notable changes to SimpleLog are documented in this file.
 
 ## [Unreleased]
 
+## [2.3.2] - 2026-12-26
+
 ### Fixed
 
 - The macOS app now has a valid signature, so macOS is less likely to block it.
