@@ -4,6 +4,12 @@ Toutes les évolutions notables de SimpleLog sont listées dans ce fichier.
 
 ## [Non publié]
 
+## [2.3.3] - 2026-12-27
+
+### Corrigé
+
+- La recherche de mise à jour fonctionne de nouveau dans l’application installée : elle n’échoue plus sur une erreur de certificat.
+
 ## [2.3.2] - 2026-12-26
 
 ### Corrigé

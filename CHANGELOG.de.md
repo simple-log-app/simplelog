@@ -4,6 +4,12 @@ Alle nennenswerten Änderungen an SimpleLog werden in dieser Datei dokumentiert.
 
 ## [Unveröffentlicht]
 
+## [2.3.3] - 2026-12-27
+
+### Behoben
+
+- Die Suche nach Updates funktioniert in der installierten App wieder und scheitert nicht mehr an einem Zertifikatsfehler.
+
 ## [2.3.2] - 2026-12-26
 
 ### Behoben

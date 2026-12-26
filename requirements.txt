@@ -8,3 +8,4 @@ google-cloud-resource-manager>=1.19.0
 azure-monitor-query>=2.0.0
 azure-identity>=1.27.1
 cryptography>=51.0.1
+certifi>=2024.2.2

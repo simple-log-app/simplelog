@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "simplelog"
-version = "2.3.2"
+version = "2.3.3"
 requires-python = ">=3.11"
 dependencies = [
     "PyQt6>=6.6.0,<6.11",
@@ -16,6 +16,7 @@ dependencies = [
     "google-cloud-resource-manager>=1.19.0",
     "azure-monitor-query>=2.0.0",
     "azure-identity>=1.27.1",
+    "certifi>=2024.2.2",
 ]
 
 [project.scripts]

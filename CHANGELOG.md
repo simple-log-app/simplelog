@@ -4,6 +4,12 @@ All notable changes to SimpleLog are documented in this file.
 
 ## [Unreleased]
 
+## [2.3.3] - 2026-12-27
+
+### Fixed
+
+- Checking for updates works again in the packaged app: it no longer fails with a certificate error.
+
 ## [2.3.2] - 2026-12-26
 
 ### Fixed

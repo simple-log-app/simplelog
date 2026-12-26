@@ -21,6 +21,7 @@ from PyQt6.QtNetwork import QLocalServer, QLocalSocket
 from PyQt6.QtWidgets import QApplication
 
 from simplelog.core import highlight_rules, i18n
+from simplelog.core.certificates import ensure_ca_bundle
 from simplelog.ui.main_window import MainWindow
 from simplelog.ui.ui_theme import apply_mode, load_theme
 from simplelog.ui.ui_widgets import MessageBox, install_qt_translations
@@ -144,6 +145,7 @@ def _setup_ipc_server(window: MainWindow) -> QLocalServer:
 
 
 def main():
+    ensure_ca_bundle()
     _install_excepthooks()
     args = _parse_args()
 
